@@ -16,6 +16,23 @@
   $("email").textContent = S.contact.email;
   $("email").href = "mailto:" + S.contact.email;
   $("city").textContent = S.contact.city;
+  const C = S.contact;
+  if (C.whatsapp) { $("wa").textContent = "+" + C.whatsapp; $("wa").href = "https://wa.me/" + C.whatsapp; $("waRow").classList.remove("hide"); }
+  const soc = [["linkedin", "ti-brand-linkedin", "لينكدإن"], ["x", "ti-brand-x", "إكس"], ["tiktok", "ti-brand-tiktok", "تيك توك"]].filter(k => C[k[0]]);
+  if (soc.length) {
+    $("social").innerHTML = soc.map(k => `<a href="${esc(C[k[0]])}" target="_blank" rel="noopener" aria-label="${k[2]}"><i class="ti ${k[1]}" aria-hidden="true"></i></a>`).join("");
+    $("socRow").classList.remove("hide");
+  }
+
+  // الوضع الليلي
+  const root = document.documentElement, mode = $("mode");
+  const paint = () => { mode.innerHTML = `<i class="ti ${root.dataset.theme === "dark" ? "ti-sun" : "ti-moon"}" aria-hidden="true"></i>`; };
+  mode.addEventListener("click", () => {
+    root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
+    paint();
+  });
+  paint();
   $("yr").textContent = new Date().getFullYear();
 
   // تمرير ناعم

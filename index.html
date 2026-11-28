@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -16,7 +17,10 @@
 <body data-s="0">
 <nav>
   <a class="logo" href="#top">نوره الحربي</a>
-  <div class="links"><a href="#pin">عني</a><a href="#pin" data-go="2">أعمالي</a><a href="#contact">تواصل</a></div>
+  <div class="right">
+    <div class="links"><a href="#pin">عني</a><a href="#pin" data-go="2">أعمالي</a><a href="#contact">تواصل</a></div>
+    <button class="mode" id="mode" aria-label="تبديل الوضع الليلي"><i class="ti ti-moon" aria-hidden="true"></i></button>
+  </div>
 </nav>
 
 <header class="hero" id="top">
@@ -65,7 +69,9 @@
   <h2>خلّينا نتواصل</h2>
   <ul>
     <li><span>البريد الجامعي</span><a id="email"></a></li>
+    <li id="waRow" class="hide"><span>واتساب</span><a id="wa" target="_blank" rel="noopener"></a></li>
     <li><span>المدينة</span><b id="city"></b></li>
+    <li id="socRow" class="hide"><span>حساباتي</span><div class="social" id="social"></div></li>
   </ul>
 </section>
 <footer>© <span id="yr"></span> نوره الحربي</footer>

@@ -25,5 +25,12 @@ window.SITE = {
     { type: "blog", title: "مدونات ومقالات", note: "قراءات في المسؤولية المجتمعية للجامعات" },
     { type: "info", title: "إنفوجرافيك", note: "ملخصات بصرية للسياسات التعليمية" }
   ],
-  contact: { email: "nalmohammadi0026@stu.kau.edu.sa", city: "جدة" }
+  contact: {
+    email: "nalmohammadi0026@stu.kau.edu.sa",
+    city: "جدة",
+    whatsapp: "",   // بالصيغة الدولية بدون + مثل 9665XXXXXXXX
+    linkedin: "",   // الرابط الكامل
+    x: "",          // الرابط الكامل
+    tiktok: ""      // الرابط الكامل
+  }
 };

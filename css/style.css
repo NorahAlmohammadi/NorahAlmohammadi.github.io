@@ -3,6 +3,18 @@
   --ink:#2e2433;--soft:#6b5f6e;--line:rgba(46,36,51,.13);
   --card:rgba(255,255,255,.42);--acc:#7a5f95;--green:#6f8f74;--pink:#c98a98;
   color-scheme:light}
+[data-theme=dark]{
+  --bg:#1f1b24;--bg1:#241e2b;--bg2:#1d2220;--bg3:#271e22;
+  --ink:#ede6da;--soft:#ada3ac;--line:rgba(237,230,218,.12);
+  --card:rgba(255,255,255,.04);--acc:#b8a0d2;--green:#93b098;--pink:#d9a3b0;
+  color-scheme:dark}
+[data-theme=dark] .shelf{border-bottom-color:rgba(237,230,218,.14)}
+.right{display:flex;align-items:center;gap:6px}
+.mode{all:unset;cursor:pointer;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;font-size:20px;color:var(--ink);background:var(--card);border:1px solid var(--line);transition:background .3s}
+.mode:hover,.mode:focus-visible{border-color:var(--acc)}
+.social{display:flex;gap:10px;flex-wrap:wrap}
+.social a{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);font-size:21px;text-decoration:none;color:var(--ink);transition:background .3s,color .3s}
+.social a:hover,.social a:focus-visible{background:var(--acc);color:var(--bg);outline:none}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:18px/1.9 "Noto Naskh Arabic",Tahoma,serif;overflow-x:clip;transition:background-color 1s ease}
@@ -64,6 +76,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;justify-content:spac
 .contact li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .contact li span{color:var(--soft)}
 .contact li a{overflow-wrap:anywhere;direction:ltr;text-decoration:none;color:var(--acc)}
+.contact li.hide{display:none}
 footer{text-align:center;padding:24px 16px 40px;font-size:14px;color:var(--soft)}
 
 @media(max-width:760px){
