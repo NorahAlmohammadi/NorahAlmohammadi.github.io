@@ -146,8 +146,10 @@
     btns.forEach((b, k) => b.setAttribute("aria-current", k === i));
     const next = faces[i];
     if (hasG) {
-      if (prev) gsap.to(prev, { autoAlpha: 0, y: -16, duration: 0.35, ease: "power2.in" });
-      gsap.fromTo(next, { autoAlpha: 0, y: 22 }, { autoAlpha: 1, y: 0, duration: 0.6, delay: prev ? 0.2 : 0, ease: "power3.out" });
+      // أوقف أي حركة سابقة وأخفِ كل الفصول ما عدا الحالي، حتى لا تتراكب مع التمرير السريع
+      faces.forEach(f => { gsap.killTweensOf(f); gsap.killTweensOf(f.querySelectorAll("*")); if (f !== next && f !== prev) gsap.set(f, { autoAlpha: 0, y: 0 }); });
+      if (prev) gsap.to(prev, { autoAlpha: 0, y: -16, duration: 0.25, ease: "power2.in" });
+      gsap.fromTo(next, { autoAlpha: 0, y: 22 }, { autoAlpha: 1, y: 0, duration: 0.5, delay: prev ? 0.15 : 0, ease: "power3.out" });
       gsap.fromTo(next.querySelectorAll(".book, .plate, .tl li, .tags span"), { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.5, stagger: 0.06, delay: 0.3, ease: "power2.out" });
     } else {
       faces.forEach(f => { f.style.visibility = f === next ? "visible" : "hidden"; f.style.opacity = f === next ? 1 : 0; });
