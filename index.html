@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
 <head>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"light"}catch(e){document.documentElement.dataset.theme="light"}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>نوره الحربي | ملف الإنجاز</title>
-<meta name="description" content="ملف إنجاز نوره الحربي، باحثة ماجستير في القيادة والسياسات التربوية">
+<meta name="description" content="ملف إنجاز نوره الحربي، باحثة ماجستير في القيادة والسياسات التربوية بجامعة الملك عبدالعزيز">
 <meta name="theme-color" content="#ece4d6">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,19 +15,26 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-s="0">
-<nav>
+
+<div class="topbar">
+  <img src="assets/logos/kau-education.png" alt="جامعة الملك عبدالعزيز، كلية التربية" class="kau">
+  <span>برنامج ماجستير القيادة والسياسات التربوية</span>
+</div>
+
+<nav id="nav">
   <a class="logo" href="#top">نوره الحربي</a>
-  <div class="right">
-    <div class="links"><a href="#pin">عني</a><a href="#pin" data-go="2">أعمالي</a><a href="#contact">تواصل</a></div>
-    <button class="mode" id="mode" aria-label="تبديل الوضع الليلي"><i class="ti ti-moon" aria-hidden="true"></i></button>
+  <div class="links">
+    <a href="#pin">عني</a><a href="#research">البحث العلمي</a><a href="#talks">العروض</a><a href="#coverage">التغطيات</a><a href="#certs">الشهادات</a><a href="#contact">تواصل</a>
   </div>
+  <button class="mode" id="mode" aria-label="تبديل الوضع الليلي"><i class="ti ti-moon" aria-hidden="true"></i></button>
 </nav>
 
 <header class="hero" id="top">
   <span class="glow"></span>
-  <small>ملف الإنجاز</small>
+  <small>ملف الإنجاز الأكاديمي</small>
   <h1 id="name"></h1>
   <p><span class="role" id="role"></span>. <span id="intro"></span></p>
+  <div class="interests" id="interests"></div>
   <a class="down" href="#pin"><i></i>ابدأ الجولة</a>
 </header>
 
@@ -36,32 +43,90 @@
     <ol class="steps">
       <li><button data-i="0">من أنا</button></li>
       <li><button data-i="1">مسيرتي</button></li>
-      <li><button data-i="2">أعمالي</button></li>
+      <li><button data-i="2">مشاريعي</button></li>
       <li><button data-i="3">مصادر تعلّمت منها</button></li>
     </ol>
     <div class="card">
-      <article class="face">
-        <h2>من أنا</h2>
-        <div id="about"></div>
-        <div class="tags" id="tags"></div>
-      </article>
-      <article class="face">
-        <h2>مسيرتي</h2>
-        <ol class="tl" id="tl"></ol>
-        <p class="note">يكتمل الخط الزمني بالسنوات وكل الدورات بعد إضافة السيرة الذاتية.</p>
-      </article>
-      <article class="face">
-        <h2>أعمالي</h2>
-        <p>كل عمل كتاب على الرف. اضغطي على أي كتاب لفتحه.</p>
-        <div class="shelf" id="shelf"></div>
-      </article>
-      <article class="face">
-        <h2>مصادر تعلّمت منها</h2>
-        <p>مصادر مختارة مرتبطة بالمقرر، بأكثر من نوع.</p>
-        <div class="plates" id="plates"></div>
-        <p class="note">نماذج للعرض، وتُضاف المصادر الحقيقية من لوحة التحكم.</p>
-      </article>
+      <article class="face"><h2>من أنا</h2><div id="about"></div><div class="tags" id="tags"></div></article>
+      <article class="face"><h2>مسيرتي</h2><ol class="tl" id="tl"></ol></article>
+      <article class="face"><h2>مشاريعي</h2><p>مشاريع أعمل عليها لربط البحث بالميدان.</p><div class="shelf" id="shelf"></div></article>
+      <article class="face"><h2>مصادر تعلّمت منها</h2><p>مصادر رجعت لها في بحثي وعروضي.</p><div class="plates" id="plates"></div></article>
     </div>
+  </div>
+</section>
+
+<section class="band" id="research">
+  <div class="wrap">
+    <p class="kicker">البحث العلمي · ورقة محكّمة في مؤتمر دولي</p>
+    <h2 class="sec" id="pTitle"></h2>
+    <p class="en" id="pEn" dir="ltr"></p>
+    <p class="venue"><i class="ti ti-building-community" aria-hidden="true"></i><span><span id="pVenue"></span><br><span id="pMeta"></span></span></p>
+    <div class="paper">
+      <div class="paper-main">
+        <blockquote id="pThesis"></blockquote>
+        <div class="figs" id="pFigs"></div>
+        <h3>ما وجدته في الأدبيات</h3>
+        <div class="axes" id="pAxes"></div>
+      </div>
+      <aside class="paper-side">
+        <h3>التصور المقترح</h3>
+        <ol class="route" id="pRoute"></ol>
+        <div class="thumbs" id="pSlides"></div>
+        <a class="btn" href="#certs"><i class="ti ti-certificate" aria-hidden="true"></i>شهادة المشاركة</a>
+      </aside>
+    </div>
+
+    <h3 class="sub">أوراق ومقالات</h3>
+    <div class="docs">
+      <button class="doc" data-reader="proposal">
+        <span class="doc-label">ورقة سياسات</span>
+        <b>تصور مقترح لتعزيز توظيف مخرجات رسائل الدراسات العليا في كلية التربية</b>
+        <span class="doc-note">خمسة أقسام، من القضية إلى مؤشرات المتابعة</span>
+        <span class="open">اقرأ <i class="ti ti-arrow-left" aria-hidden="true"></i></span>
+      </button>
+      <button class="doc" data-reader="critique">
+        <span class="doc-label">قراءة نقدية</span>
+        <b>تحليل ونقد دراستين في القضايا والاتجاهات المعاصرة</b>
+        <span class="doc-note">دراسة نوعية وأخرى كمية، وما خرجت به لرسالتي</span>
+        <span class="open">اقرأ <i class="ti ti-arrow-left" aria-hidden="true"></i></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="talks">
+  <div class="wrap">
+    <p class="kicker">العروض والمحاضرات</p>
+    <h2 class="sec">عروض قدّمتها</h2>
+    <div id="talkList"></div>
+  </div>
+</section>
+
+<section class="band" id="coverage">
+  <div class="wrap">
+    <p class="kicker">تغطيات علمية · ثلاثة أعداد</p>
+    <h2 class="sec">المؤتمر الدولي الثالث لتوظيف الذكاء الاصطناعي، يوماً بيوم</h2>
+    <p class="lead">تقرير صدر في ثلاثة أعداد، عدد لكل يوم: أبرز الجلسات، والخيوط المشتركة، وانطباعاتي كباحثة.</p>
+    <div class="covers">
+      <button class="cover" data-reader="day1"><img src="assets/work/day-1.webp" alt="غلاف العدد الأول" loading="lazy"><span>العدد الأول · الثلاثاء 13 أكتوبر</span></button>
+      <button class="cover" data-reader="day2"><img src="assets/work/day-2.webp" alt="غلاف العدد الثاني" loading="lazy"><span>العدد الثاني · الأربعاء 14 أكتوبر</span></button>
+      <button class="cover" data-reader="day3"><img src="assets/work/day-3.webp" alt="غلاف العدد الختامي" loading="lazy"><span>العدد الختامي · الخميس 15 أكتوبر</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="certs">
+  <div class="wrap">
+    <p class="kicker">الشهادات</p>
+    <h2 class="sec">شهادات وتقدير</h2>
+    <div id="certList"></div>
+  </div>
+</section>
+
+<section class="band logos-band" aria-label="الجهات">
+  <div class="wrap">
+    <p class="kicker">جهات أعتز بالارتباط بها</p>
+    <div class="logos" id="logos"></div>
   </div>
 </section>
 
@@ -74,7 +139,26 @@
     <li id="socRow" class="hide"><span>حساباتي</span><div class="social" id="social"></div></li>
   </ul>
 </section>
-<footer>© <span id="yr"></span> نوره الحربي</footer>
+<footer>© <span id="yr"></span> نوره الحربي · جامعة الملك عبدالعزيز</footer>
+
+<dialog id="reader" aria-label="قارئ">
+  <div class="r-head">
+    <div><span class="r-label" id="rLabel"></span><b id="rTitle"></b></div>
+    <button class="r-x" id="rClose" aria-label="إغلاق"><i class="ti ti-x" aria-hidden="true"></i></button>
+  </div>
+  <div class="r-pages" id="rPages"></div>
+  <div class="r-foot">
+    <button class="r-nav" id="rPrev" aria-label="الصفحة السابقة"><i class="ti ti-arrow-right" aria-hidden="true"></i></button>
+    <span id="rCount"></span>
+    <button class="r-nav" id="rNext" aria-label="الصفحة التالية"><i class="ti ti-arrow-left" aria-hidden="true"></i></button>
+  </div>
+</dialog>
+
+<dialog id="lightbox" aria-label="عرض الصورة">
+  <button class="r-x" id="lbClose" aria-label="إغلاق"><i class="ti ti-x" aria-hidden="true"></i></button>
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+</dialog>
 
 <script src="js/content.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
