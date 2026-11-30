@@ -71,6 +71,7 @@ window.SITE_EN = {
 
   news: [
     { date: "November 2026", title: "Translated a paper on ethical AI-assisted writing", note: "An Arabic translation of Cheng et al. (2025) with a slide deck, for the Educational Technologies course.", link: "#translation" },
+    { date: "11–12 November 2026", title: "Attended the Edeathon Forum for Innovative Educational Solutions", note: "At the Faculty of Education, King Abdulaziz University.", link: "#career" },
     { date: "November 2026", title: "Academic portfolio launched", note: "A personal site bringing my research and talks together in one place." },
     { date: "19 October 2026", title: "Certificate of participation with a research paper", note: "From Scientific Events Gate, Malaysia, for my paper at the 3rd International Conference.", link: "#certs" },
     { date: "15 October 2026", title: "Presented at an international conference for the first time", note: "My paper was one of 41 accepted out of 75 at the 3rd International Conference on AI.", link: "#research" }
@@ -87,6 +88,7 @@ window.SITE_EN = {
     ],
     achH: "Achievements",
     ach: [
+      { y: "2026", t: "Attended the Edeathon Forum for Innovative Educational Solutions", o: "Faculty of Education, King Abdulaziz University", cert: "c21" },
       { y: "2025", t: "Delivered two training courses on planning and productivity", o: "Dar Al-Qalam Private School and Al-Faisaliah Women's Charity" },
       { y: "2024", t: "Managed and organised two panel discussions", o: "Central Library, King Abdulaziz University" },
       { y: "2021", t: "Certificate of appreciation for volunteer work", o: "Al-Hamdaniyah Women's Office, Neighbourhood Centres Association", cert: "c06" },
