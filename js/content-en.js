@@ -328,7 +328,7 @@ window.SITE_EN = {
     flow: [["NotebookLM", "Translating the paper and its figures from the source file itself, to limit hallucination"], ["Claude", "Organising and formatting the translation in Word"], ["Manual review", "Checking the translation and adding the figures"], ["Claude", "Summarising the key ideas for the presentation"], ["ChatGPT", "Building the slide deck"], ["GitHub", "Publishing and archiving the deck"]],
     human: "Human review",
     quote: "The tool helps me organise, phrase and translate; the idea, the verification and the responsibility for the final output remain mine as a researcher.",
-    deckH: "The presentation", deck: "https://almohammdin.github.io/services/academic-ai-writing/",
+    deckH: "The presentation", deck: "https://norahalmohammadi.github.io/academic-ai-writing/",
     deckNote: "11 slides (in Arabic) · use the arrows inside the deck", full: "Full screen", openNew: "Open in a new page",
     readBtn: "Read the translation",
     learned: "I learned that AI speeds up and organises the work but never replaces human review at each stage. I now have a practical tool to check my own use of AI in my thesis."
