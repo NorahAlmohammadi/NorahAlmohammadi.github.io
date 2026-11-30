@@ -56,6 +56,7 @@ window.SITE_EN = {
   contents: [
     ["#pin", "ti-user", "About", "A short introduction, my academic path and my projects."],
     ["#news", "ti-bell", "Latest news", "Recent achievements and participations."],
+    ["#career", "ti-briefcase", "Professional path", "Work experience, achievements and every training course."],
     ["#research", "ti-flask", "Research", "My peer-reviewed conference paper, its findings and proposed model."],
     ["#papers", "ti-file-text", "Papers and essays", "A policy paper and a critical review of two studies."],
     ["#talks", "ti-presentation", "Talks", "Two talks on contemporary issues in education, with selected slides."],
@@ -73,6 +74,32 @@ window.SITE_EN = {
     { date: "19 October 2026", title: "Certificate of participation with a research paper", note: "From Scientific Events Gate, Malaysia, for my paper at the 3rd International Conference.", link: "#certs" },
     { date: "15 October 2026", title: "Presented at an international conference for the first time", note: "My paper was one of 41 accepted out of 75 at the 3rd International Conference on AI.", link: "#research" }
   ],
+
+  career: {
+    kicker: "Professional path", title: "Practical experience before research, and alongside it",
+    lead: "I have worked in administration, planning, marketing and community work. That experience is why I keep asking: how does research reach the field?",
+    expH: "Experience",
+    exp: [
+      { y: "2017–2022", t: "Advertising agent", o: "Atheel Trading Company", d: ["Planned and ran advertising campaigns, organising tasks to meet deadlines", "Monitored team performance and improved workflow to raise efficiency", "Oversaw digital and traditional campaigns in line with brand goals"] },
+      { y: "2023", t: "Social media specialist", o: "Blomon Company", d: ["Managed Instagram ad campaigns for several stores, growing engagement and sales", "Built digital identities for brands and strengthened their visual presence", "Produced advertising and visual content that increased reach and engagement"] },
+      { y: "Freelance", t: "Student and digital services provider", o: "Volunteer platforms and charities", d: ["Delivered 200+ digital services: CVs, presentations, research and surveys", "Supported charities with design and digital content for projects and events"] }
+    ],
+    achH: "Achievements",
+    ach: [
+      { y: "2025", t: "Delivered two training courses on planning and productivity", o: "Dar Al-Qalam Private School and Al-Faisaliah Women's Charity" },
+      { y: "2024", t: "Managed and organised two panel discussions", o: "Central Library, King Abdulaziz University" },
+      { y: "", t: "Certificate of appreciation for volunteer work", o: "Namaa Volunteer Team" },
+      { y: "", t: "Certificate of appreciation for community contribution", o: "Neighbourhood Centres Association" }
+    ],
+    coursesH: "Training courses",
+    coursesLead: "Every course I have taken, grouped by field.",
+    courses: [
+      { icon: "ti-chess", name: "Planning and strategy", c: "#7a5f95", items: ["Strategic planning", "Strategic plans for digital transformation", "Project management", "Feasibility studies"] },
+      { icon: "ti-building-bank", name: "Organisation and governance", c: "#6f8f74", items: ["Organisational structures and manuals", "Government financial oversight and control"] },
+      { icon: "ti-bulb", name: "Innovation and marketing", c: "#c98a98", items: ["Innovation in government work", "Digital marketing and brand identity basics"] },
+      { icon: "ti-heart-handshake", name: "Community work", c: "#b58a4a", items: ["Foundations of community work and development initiative design (23 hours)", "Advanced Raed in Social Initiative Design"] }
+    ]
+  },
 
   paper: {
     title: "Using Artificial Intelligence to Leverage Postgraduate Research Findings for Community Development: An Analytical Literature Review",

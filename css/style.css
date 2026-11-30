@@ -316,6 +316,34 @@ button.btn{background:none;cursor:pointer;font:inherit;font-size:15px}
 @media(max-width:960px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:860px){.tr-top,.checkbox-wrap{grid-template-columns:1fr}.levels{grid-template-columns:1fr}.checks{grid-row:auto}}
 @media(max-width:600px){.flow{grid-template-columns:1fr 1fr}.deck{aspect-ratio:4/3}.checks li{flex-direction:column;align-items:stretch}.yn button{flex:1}}
+/* ===== المسيرة المهنية ===== */
+.career{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:start}
+.exp{list-style:none;margin:0;padding:0}
+.exp>li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.exp>li:first-child{padding-top:0}
+.yr{color:var(--acc);font-weight:600;font-size:15px;white-space:nowrap;direction:ltr;text-align:start;unicode-bidi:isolate}
+.exp b{font-size:18px;display:block}
+.exp small{color:var(--pink);font-size:14.5px;font-weight:600}
+.exp ul{margin:8px 0 0;padding-inline-start:18px}
+.exp ul li{font-size:15px;color:var(--soft);line-height:1.8}
+.ach{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ach li{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;background:var(--bg);border:1px solid var(--line)}
+.ach i{font-size:22px;color:var(--pink);margin-top:2px}
+.ach b{display:block;font-size:16px;line-height:1.6}
+.ach small{color:var(--soft);font-size:14px}
+.courses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+.cgroup{border-radius:20px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
+.cg-head{display:flex;align-items:center;gap:10px;padding:14px 16px;background:color-mix(in srgb,var(--gc) 16%,transparent);border-bottom:3px solid var(--gc)}
+.cg-head i{font-size:22px;color:var(--gc)}
+.cg-head b{font-size:16px;flex:1}
+.cg-head span{font:600 13px/1 Georgia,serif;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--gc);color:#fff}
+.cgroup ul{list-style:none;margin:0;padding:8px 16px 14px}
+.cgroup li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px;line-height:1.65;display:flex;gap:8px}
+.cgroup li:last-child{border-bottom:0}
+.cgroup li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--gc);margin-top:.65em}
+@media(max-width:960px){.courses{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.career{grid-template-columns:1fr}}
+@media(max-width:600px){.courses{grid-template-columns:1fr}.exp>li{grid-template-columns:1fr;gap:4px}}
 /* الإنجليزية */
 :lang(en) body{font-family:"Source Serif 4",Georgia,serif;font-size:17.5px}
 :lang(en) h1,:lang(en) h2,:lang(en) h3,:lang(en) .logo,:lang(en) .steps button,:lang(en) .tl b,:lang(en) .book,:lang(en) .plate b,:lang(en) .doc b,:lang(en) .r-page h4,:lang(en) .r-head b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:-.01em}

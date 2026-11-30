@@ -131,6 +131,14 @@
     // المستجدات
     $("newsList").innerHTML = S.news.map(n => `<li><time>${esc(n.date)}</time><div><b>${n.link ? `<a href="${esc(n.link)}">${esc(n.title)}</a>` : esc(n.title)}</b><p>${esc(n.note)}</p></div></li>`).join("");
 
+    // المسيرة المهنية
+    const K = S.career;
+    $("cKicker").textContent = K.kicker; $("cTitle").textContent = K.title; $("cLead").textContent = K.lead;
+    $("cExpH").textContent = K.expH; $("cAchH").textContent = K.achH; $("cCoursesH").textContent = K.coursesH; $("cCoursesLead").textContent = K.coursesLead;
+    $("cExp").innerHTML = K.exp.map(e => `<li><span class="yr">${esc(e.y)}</span><div><b>${esc(e.t)}</b><small>${esc(e.o)}</small><ul>${e.d.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></li>`).join("");
+    $("cAch").innerHTML = K.ach.map(a => `<li><i class="ti ti-award" aria-hidden="true"></i><div><b>${esc(a.t)}</b><small>${esc(a.o)}${a.y ? ` · ${esc(a.y)}` : ""}</small></div></li>`).join("");
+    $("cCourses").innerHTML = K.courses.map(g => `<div class="cgroup" style="--gc:${esc(g.c)}"><div class="cg-head"><i class="ti ${g.icon}" aria-hidden="true"></i><b>${esc(g.name)}</b><span>${g.items.length}</span></div><ul>${g.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+
     // البحث
     const P = S.paper;
     $("pTitle").textContent = P.title; $("pEn").textContent = P.en;
