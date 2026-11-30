@@ -60,6 +60,7 @@ window.SITE_EN = {
     ["#papers", "ti-file-text", "Papers and essays", "A policy paper and a critical review of two studies."],
     ["#talks", "ti-presentation", "Talks", "Two talks on contemporary issues in education, with selected slides."],
     ["#coverage", "ti-news", "Conference coverage", "A three-issue report on an international conference."],
+    ["#translation", "ti-language", "Academic translation", "A translated paper on AI and ethical academic writing, with its slides and an interactive tool."],
     ["#resources", "ti-books", "Learning resources", "Videos, articles, infographics, books and platforms."],
     ["#skills", "ti-target-arrow", "Skills map", "The skills I have built, linked to their evidence."],
     ["#certs", "ti-certificate", "Certificates", "Participation and recognition."],
@@ -67,6 +68,7 @@ window.SITE_EN = {
   ],
 
   news: [
+    { date: "November 2026", title: "Translated a paper on ethical AI-assisted writing", note: "An Arabic translation of Cheng et al. (2025) with a slide deck, for the Educational Technologies course.", link: "#translation" },
     { date: "November 2026", title: "Academic portfolio launched", note: "A personal site bringing my research and talks together in one place." },
     { date: "19 October 2026", title: "Certificate of participation with a research paper", note: "From Scientific Events Gate, Malaysia, for my paper at the 3rd International Conference.", link: "#certs" },
     { date: "15 October 2026", title: "Presented at an international conference for the first time", note: "My paper was one of 41 accepted out of 75 at the 3rd International Conference on AI.", link: "#research" }
@@ -103,6 +105,19 @@ window.SITE_EN = {
   ],
 
   readers: {
+    translation: {
+      label: "Academic translation",
+      title: "AI-assisted academic writing: recommendations for ethical use",
+      sub: "Cheng, Calhoun & Reedy (2025) · Arabic translation by Norah Almohammadi",
+      pages: [
+        { k: "Abstract", h: "A powerful tool with real risks", p: ["Since ChatGPT's wide release in 2022, generative AI tools have become available to researchers worldwide. Studies have found problems with plagiarism, hallucination and fabricated references, raising legitimate concerns about accuracy and integrity in academic writing.", "The paper reviews publishers' positions, describes potential problems, and proposes three categories of ethical use and four guiding principles."] },
+        { k: "Publishers", h: "Two shared principles", l: ["AI is not an author and should not be credited with academic work, because it cannot take responsibility for published work.", "The researcher's intellectual and creative contribution comes first; the tool must not replace it."] },
+        { k: "Problems", h: "Three main challenges", l: ["Plagiarism: output may closely resemble a source without the researcher noticing.", "Hallucination: convincing but fabricated or inaccurate content, because the models do not check facts.", "Fabricated references: in a study of 50 protocols, 38% of references had a wrong or fabricated DOI and 16% were entirely fabricated."], f: [["38%", "References with a wrong DOI"], ["16%", "Entirely fabricated references"], ["7%", "Fully accurate references in another study"]] },
+        { k: "Framework", h: "Two questions before any use", l: ["What exactly are these models trained to do? They link text statistically without fact-checking, so their strength is structure and phrasing, not knowledge.", "Will using them harm critical thinking and academic growth? Assistance can easily turn into dependence."] },
+        { k: "Levels", h: "From acceptable to suspect", l: ["Ethically acceptable: restructuring existing text, such as proofreading, readability and translation.", "Ethically contingent: outlining, summarising, clarity and brainstorming, provided the output reflects the author's ideas.", "Ethically suspect: drafting wholly new text, developing concepts, interpreting data or reviewing the literature."] },
+        { k: "Conclusion", h: "The four-question checklist", p: ["Building on criteria for responsible use (human vetting, substantial human contribution, and disclosure), the authors propose four questions: intellectual contribution, academic competence, content accuracy and transparency. If any answer is no, the author should revisit their writing process.", "The challenge remains to decide when and how to use these tools without losing deep thinking and critical analysis."] }
+      ]
+    },
     proposal: {
       label: "Policy paper",
       title: "A proposal to strengthen the use of graduate thesis outputs at the Faculty of Education, King Abdulaziz University",
@@ -212,16 +227,56 @@ window.SITE_EN = {
   ],
 
   skills: [
+    { icon: "ti-language", name: "Academic translation", note: "Rendering a peer-reviewed paper into Arabic accurately, with human review at every stage.", ev: [["#translation", "Cheng et al. translation"]] },
     { icon: "ti-search", name: "Systematic literature review", note: "Collecting studies, organising them into themes and identifying the gap.", ev: [["#research", "Conference paper"], ["#papers", "Policy proposal"]] },
     { icon: "ti-zoom-check", name: "Methodological critique", note: "Assessing the fit between method, sample, instruments and findings.", ev: [["#papers", "Critique of two studies"]] },
     { icon: "ti-file-certificate", name: "Policy writing", note: "Turning a gap into a proposal with an implementing body and indicators.", ev: [["#papers", "Policy proposal"], ["#research", "Conference paper"]] },
-    { icon: "ti-robot", name: "Responsible use of AI", note: "Disclosure, human verification and governance frameworks.", ev: [["#research", "Conference paper"], ["#talks", "AI talk"], ["#coverage", "Coverage"]] },
+    { icon: "ti-robot", name: "Responsible use of AI", note: "Disclosure, human verification and governance frameworks.", ev: [["#research", "Conference paper"], ["#translation", "Translation"], ["#talks", "AI talk"], ["#coverage", "Coverage"]] },
     { icon: "ti-scale", name: "Comparative policy analysis", note: "Comparing international models with the Saudi context.", ev: [["#talks", "Privatisation talk"]] },
     { icon: "ti-microphone", name: "Science communication", note: "Presenting research and writing concisely for varied audiences.", ev: [["#research", "Conference talk"], ["#talks", "Talks"], ["#coverage", "Coverage"]] },
     { icon: "ti-device-laptop", name: "Digital design and platforms", note: "Turning research ideas into working digital tools.", ev: [["#pin", "Masar and Jana"], ["#top", "This website"]] }
   ],
 
+  translation: {
+    kicker: "Academic translation · Educational Technologies and Applications course",
+    title: "AI-assisted academic writing: recommendations for ethical use",
+    en: "الكتابة الأكاديمية بمساعدة الذكاء الاصطناعي: توصيات للاستخدام الأخلاقي",
+    cite: "Cheng, A., Calhoun, A., & Reedy, G. (2025). Advances in Simulation",
+    doi: "https://doi.org/10.1186/s41077-025-00350-6", doiLabel: "Original paper",
+    whyH: "Why I chose it",
+    why: "My classmates and I are preparing our research plans and master's theses, a stage in which we will likely use AI tools for drafting, organising or translating. I wanted to understand the ethical frameworks for this use in advance, to avoid plagiarism, fabricated information or inaccurate references. The paper offers a practical classification and a checklist that can be applied directly while writing a thesis.",
+    figs: [["tr-fig1", "AI claims versus human oversight"], ["tr-fig2", "A matrix for the ethical use of generative AI tools"], ["tr-fig3", "Author checklist: a self-assessment tool"]],
+    levelsH: "Three levels of use",
+    levels: [
+      { c: "ok", name: "Ethically acceptable", ex: ["Grammar and spelling", "Readability", "Language translation"], tip: "Make sure edits reflect your voice and critical thinking; have translations checked by a native speaker." },
+      { c: "mid", name: "Ethically contingent", ex: ["Outlining existing content", "Summarising", "Improving clarity", "Brainstorming"], tip: "Make sure the output reflects your ideas without changing the meaning, and attribute borrowed ideas." },
+      { c: "no", name: "Ethically suspect", ex: ["Drafting entirely new text", "Developing new concepts", "Interpreting data", "Literature review"], tip: "Not recommended: it invites hallucination and bias, and removes your deep engagement with the material." }
+    ],
+    checkH: "Try the checklist on your own work",
+    checkLead: "Four questions the paper suggests before submitting any work written with AI assistance.",
+    checks: [
+      ["Intellectual contribution", "Did you use it in a way that keeps the core ideas and critical analysis your own?"],
+      ["Academic competence", "Did you use it in a way that preserves your core research and writing skills?"],
+      ["Content accuracy", "Did you double-check that all content and references are accurate, reliable and unbiased?"],
+      ["Transparency", "Did you clearly disclose how the tool was used and which parts it contributed to?"]
+    ],
+    yes: "Yes", no: "No",
+    resWait: "Answer all four questions to see the result.",
+    resOk: "Your use is consistent with the recommendations. Remember that disclosure is still required even when every answer is yes.",
+    resNo: "Ethically suspect use: revisit your writing process to address: ",
+    flowH: "How I produced this work",
+    flowLead: "Applying the transparency principle the paper calls for, these are the tools I used, with my own review at every stage:",
+    flow: [["NotebookLM", "Translating the paper and its figures from the source file itself, to limit hallucination"], ["Claude", "Organising and formatting the translation in Word"], ["Manual review", "Checking the translation and adding the figures"], ["Claude", "Summarising the key ideas for the presentation"], ["ChatGPT", "Building the slide deck"], ["GitHub", "Publishing and archiving the deck"]],
+    human: "Human review",
+    quote: "The tool helps me organise, phrase and translate; the idea, the verification and the responsibility for the final output remain mine as a researcher.",
+    deckH: "The presentation", deck: "https://almohammdin.github.io/services/academic-ai-writing/",
+    deckNote: "11 slides (in Arabic) · use the arrows inside the deck", full: "Full screen", openNew: "Open in a new page",
+    readBtn: "Read the translation",
+    learned: "I learned that AI speeds up and organises the work but never replaces human review at each stage. I now have a practical tool to check my own use of AI in my thesis."
+  },
+
   certificates: [
+    { img: "certificate-raed", title: "Foundations of Community Work and Development Initiative Design", by: "Al Fozan Academy for Nonprofit Leadership Development, King Fahd University of Petroleum and Minerals", note: "Certificate of course completion · 23 hours · 15 July 2026" },
     { img: "certificate", title: "Certificate of participation with a research paper", by: "Scientific Events Gate, Malaysia", note: "3rd International Conference on AI in Education and Scientific Research · 25 hours · Issued 19 October 2026" }
   ],
 

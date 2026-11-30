@@ -9,6 +9,25 @@
   let lenis = null;
   let cur = -1;
   let resTab = 0;
+  let answers = [null, null, null, null];
+
+  // ===== قائمة المراجعة التفاعلية =====
+  const drawCheck = () => {
+    const T = S.translation, box = $("trRes");
+    document.querySelectorAll("#trChecks [data-q]").forEach(b => b.setAttribute("aria-pressed", answers[+b.dataset.q] === +b.dataset.v));
+    box.className = "check-res";
+    if (answers.includes(null)) { box.textContent = T.resWait; return; }
+    const bad = answers.map((a, i) => a === 0 ? T.checks[i][0] : null).filter(Boolean);
+    if (!bad.length) { box.classList.add("ok"); box.textContent = T.resOk; }
+    else { box.classList.add("no"); box.textContent = T.resNo + bad.join(lang === "en" ? ", " : "، ") + (lang === "en" ? "." : "."); }
+  };
+  $("trChecks").addEventListener("click", e => { const b = e.target.closest("[data-q]"); if (!b) return; answers[+b.dataset.q] = +b.dataset.v; drawCheck(); });
+  $("deckFull").addEventListener("click", () => {
+    const el = $("deckBox");
+    const req = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (req) { try { const r = req.call(el); if (r && r.catch) r.catch(() => window.open(S.translation.deck, "_blank")); } catch (e) { window.open(S.translation.deck, "_blank"); } }
+    else window.open(S.translation.deck, "_blank");
+  });
 
   const learnedBox = (txt) => `<b>${esc(U.learned)}</b><span>${esc(txt)}</span>`;
 
@@ -130,6 +149,26 @@
         <span class="doc-note">${esc(d.note)}</span>
         <span class="open">${esc(U.read)} <i class="ti ti-arrow-left flip" aria-hidden="true"></i></span>
       </button><div class="learned sm">${learnedBox(d.learned)}</div></div>`).join("");
+
+    // الترجمة العلمية
+    const T = S.translation;
+    $("trKicker").textContent = T.kicker; $("trTitle").textContent = T.title; $("trEn").textContent = T.en;
+    $("trEn").dir = lang === "en" ? "rtl" : "ltr";
+    $("trCite").textContent = T.cite; $("trDoi").textContent = T.doiLabel; $("trDoi").href = T.doi;
+    $("trWhyH").textContent = T.whyH; $("trWhy").textContent = T.why; $("trRead").textContent = T.readBtn;
+    $("trFigs").innerHTML = T.figs.map(f => `<button class="thumb fig" data-zoom="${esc(f[0])}" data-cap="${esc(f[1])}" aria-label="${esc(U.zoom)}: ${esc(f[1])}"><img src="${img(f[0])}" alt="${esc(f[1])}" loading="lazy"></button>`).join("");
+    $("trLevelsH").textContent = T.levelsH;
+    $("trLevels").innerHTML = T.levels.map((l, i) => `<div class="level ${l.c}"><span class="lv-n">${i + 1}</span><b>${esc(l.name)}</b><ul>${l.ex.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>${esc(l.tip)}</p></div>`).join("");
+    $("trCheckH").textContent = T.checkH; $("trCheckLead").textContent = T.checkLead;
+    $("trChecks").innerHTML = T.checks.map((c, i) => `<li><div><b>${esc(c[0])}</b><span>${esc(c[1])}</span></div><div class="yn" role="group" aria-label="${esc(c[0])}"><button data-q="${i}" data-v="1" aria-pressed="false">${esc(T.yes)}</button><button data-q="${i}" data-v="0" aria-pressed="false">${esc(T.no)}</button></div></li>`).join("");
+    answers = [null, null, null, null]; drawCheck();
+    $("trFlowH").textContent = T.flowH; $("trFlowLead").textContent = T.flowLead;
+    $("trFlow").innerHTML = T.flow.map(f => `<li><b>${esc(f[0])}</b><span>${esc(f[1])}</span><em><i class="ti ti-user-check" aria-hidden="true"></i>${esc(T.human)}</em></li>`).join("");
+    $("trQuote").textContent = T.quote;
+    $("trDeckH").textContent = T.deckH;
+    if ($("trDeck").getAttribute("src") !== T.deck) $("trDeck").src = T.deck;
+    $("trDeckNote").textContent = T.deckNote; $("trFull").textContent = T.full; $("trOpenT").textContent = T.openNew; $("trOpen").href = T.deck;
+    $("trLearned").innerHTML = learnedBox(T.learned);
 
     // العروض
     $("talkList").innerHTML = S.talks.map(t => `
