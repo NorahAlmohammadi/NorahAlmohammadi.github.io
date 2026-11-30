@@ -136,8 +136,9 @@
     $("cKicker").textContent = K.kicker; $("cTitle").textContent = K.title; $("cLead").textContent = K.lead;
     $("cExpH").textContent = K.expH; $("cAchH").textContent = K.achH; $("cCoursesH").textContent = K.coursesH; $("cCoursesLead").textContent = K.coursesLead;
     $("cExp").innerHTML = K.exp.map(e => `<li><span class="yr">${esc(e.y)}</span><div><b>${esc(e.t)}</b><small>${esc(e.o)}</small><ul>${e.d.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></li>`).join("");
-    $("cAch").innerHTML = K.ach.map(a => `<li><i class="ti ti-award" aria-hidden="true"></i><div><b>${esc(a.t)}</b><small>${esc(a.o)}${a.y ? ` · ${esc(a.y)}` : ""}</small></div></li>`).join("");
-    $("cCourses").innerHTML = K.courses.map(g => `<div class="cgroup" style="--gc:${esc(g.c)}"><div class="cg-head"><i class="ti ${g.icon}" aria-hidden="true"></i><b>${esc(g.name)}</b><span>${g.items.length}</span></div><ul>${g.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+    const certBtn = (c, t) => c ? `<button class="cert-btn" data-src="assets/certs/${esc(c)}.webp" data-cap="${esc(t)}" aria-label="${esc(U.cert)}: ${esc(t)}" title="${esc(U.cert)}"><i class="ti ti-certificate" aria-hidden="true"></i></button>` : "";
+    $("cAch").innerHTML = K.ach.map(a => `<li><i class="ti ti-award" aria-hidden="true"></i><div><b>${esc(a.t)}</b><small>${esc(a.o)}${a.y ? ` · ${esc(a.y)}` : ""}</small></div>${certBtn(a.cert, a.t)}</li>`).join("");
+    $("cCourses").innerHTML = K.courses.map(g => `<div class="cgroup" style="--gc:${esc(g.c)}"><div class="cg-head"><i class="ti ${g.icon}" aria-hidden="true"></i><b>${esc(g.name)}</b><span>${g.items.length}</span></div><ul>${g.items.map(x => `<li><div><span class="ct">${esc(x.t)}</span>${x.m ? `<small>${esc(x.m)}</small>` : ""}</div>${certBtn(x.cert, x.t)}</li>`).join("")}</ul></div>`).join("");
 
     // البحث
     const P = S.paper;
@@ -276,8 +277,8 @@
   const lb = $("lightbox");
   document.addEventListener("click", e => {
     const r = e.target.closest("[data-reader]"); if (r) { openReader(r.dataset.reader); return; }
-    const z = e.target.closest("[data-zoom]"); if (!z) return;
-    $("lbImg").src = img(z.dataset.zoom); $("lbImg").alt = z.dataset.cap; $("lbCap").textContent = z.dataset.cap;
+    const z = e.target.closest("[data-zoom],[data-src]"); if (!z) return;
+    $("lbImg").src = z.dataset.src || img(z.dataset.zoom); $("lbImg").alt = z.dataset.cap; $("lbCap").textContent = z.dataset.cap;
     lb.showModal(); lenis && lenis.stop();
   });
   $("lbClose").addEventListener("click", () => lb.close());

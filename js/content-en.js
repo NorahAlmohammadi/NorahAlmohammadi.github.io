@@ -1,6 +1,7 @@
 // English content — mirrors content.js
 window.SITE_EN = {
   ui: {
+    cert: "View certificate",
     topbar: "Master's Programme in Educational Leadership and Policy",
     nav: [["#pin", "About"], ["#research", "Research"], ["#talks", "Talks"], ["#resources", "Resources"], ["#skills", "Skills"], ["#contact", "Contact"]],
     lang: "ع", langLabel: "النسخة العربية", mode: "Toggle dark mode",
@@ -88,16 +89,45 @@ window.SITE_EN = {
     ach: [
       { y: "2025", t: "Delivered two training courses on planning and productivity", o: "Dar Al-Qalam Private School and Al-Faisaliah Women's Charity" },
       { y: "2024", t: "Managed and organised two panel discussions", o: "Central Library, King Abdulaziz University" },
-      { y: "", t: "Certificate of appreciation for volunteer work", o: "Namaa Volunteer Team" },
-      { y: "", t: "Certificate of appreciation for community contribution", o: "Neighbourhood Centres Association" }
+      { y: "2021", t: "Certificate of appreciation for volunteer work", o: "Al-Hamdaniyah Women's Office, Neighbourhood Centres Association", cert: "c06" },
+      { y: "", t: "Certificate of appreciation for volunteering in the design team", o: "Namaa Volunteer Team, King Abdulaziz University", cert: "c07" },
+      { y: "2019", t: "Research participation at the 10th Scientific Forum", o: "Arts and photography track, King Abdulaziz University", cert: "c20" },
+      { y: "2019", t: "Attended the Saudi Women's Empowerment Conference in light of Vision 2030", o: "Prince Mishal bin Majed Centre, King Abdulaziz University", cert: "c18" }
     ],
     coursesH: "Training courses",
     coursesLead: "Every course I have taken, grouped by field.",
     courses: [
-      { icon: "ti-chess", name: "Planning and strategy", c: "#7a5f95", items: ["Strategic planning", "Strategic plans for digital transformation", "Project management", "Feasibility studies"] },
-      { icon: "ti-building-bank", name: "Organisation and governance", c: "#6f8f74", items: ["Organisational structures and manuals", "Government financial oversight and control"] },
-      { icon: "ti-bulb", name: "Innovation and marketing", c: "#c98a98", items: ["Innovation in government work", "Digital marketing and brand identity basics"] },
-      { icon: "ti-heart-handshake", name: "Community work", c: "#b58a4a", items: ["Foundations of community work and development initiative design (23 hours)", "Advanced Raed in Social Initiative Design"] }
+      { icon: "ti-chess", name: "Planning and strategy", c: "#7a5f95", items: [
+        { t: "Strategic planning", m: "Sdeem · 2021", cert: "c02" },
+        { t: "Planning, organising and performance measurement", m: "Doroob · 3 hours · 2021", cert: "c10" },
+        { t: "Strategic plans for digital transformation" },
+        { t: "Project management as a life skill", m: "Edraak · 2020", cert: "c13" },
+        { t: "Feasibility studies", m: "National Entrepreneurship Institute · 2021", cert: "c05" }
+      ]},
+      { icon: "ti-building-bank", name: "Management and governance", c: "#6f8f74", items: [
+        { t: "Fundamentals of management", m: "Doroob · 3 hours · 2021", cert: "c09" },
+        { t: "Government financial oversight", m: "Institute of Public Administration · 2020", cert: "c11" },
+        { t: "Innovation in government work", m: "Edraak · 2020", cert: "c12" },
+        { t: "Organisational structures and manuals" }
+      ]},
+      { icon: "ti-heart-handshake", name: "Community work and leadership", c: "#b58a4a", items: [
+        { t: "Foundations of community work and development initiative design", m: "Al Fozan Academy · 23 hours · 2026", cert: "../work/certificate-raed" },
+        { t: "Advanced Raed in Social Initiative Design" },
+        { t: "The American ideology of leader-making", m: "Faculty of Economics and Administration · 2019", cert: "c16" }
+      ]},
+      { icon: "ti-speakerphone", name: "Marketing and media", c: "#c98a98", items: [
+        { t: "Digital marketing and brand identity basics" },
+        { t: "How to volunteer in media", m: "Faculty of Communication and Media · 2021", cert: "c08" }
+      ]},
+      { icon: "ti-sparkles", name: "Digital and personal skills", c: "#5f7f9a", items: [
+        { t: "Information security", m: "Doroob · 3 hours · 2021", cert: "c03" },
+        { t: "Social engineering", m: "Ataa Tech initiative · 2021", cert: "c04" },
+        { t: "Debate skills", m: "Misk, Youth Voice programme · 2022", cert: "c01" },
+        { t: "Present your research in three minutes", m: "Deanship of Student Affairs · 2020", cert: "c17" },
+        { t: "What others won't tell you about your idea", m: "Deanship of Student Affairs · 2020", cert: "c19" },
+        { t: "The six pillars of success", m: "Edraak · 2019", cert: "c14" },
+        { t: "Personality and decision-making", m: "Faculty of Arts and Humanities · 2019", cert: "c15" }
+      ]}
     ]
   },
 
