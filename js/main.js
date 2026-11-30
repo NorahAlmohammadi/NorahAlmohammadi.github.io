@@ -112,7 +112,7 @@
     $("mode").setAttribute("aria-label", U.mode);
 
     // التعريف
-    $("name").textContent = S.name; $("role").textContent = S.role; $("intro").textContent = S.intro;
+    $("name").textContent = S.name; $("role").textContent = S.role;
     $("interests").innerHTML = S.interests.map(t => `<span>${esc(t)}</span>`).join("");
     if (C.cv) { $("cvBtn").href = C.cv; $("cvBtn").classList.remove("hide"); }
 
