@@ -235,8 +235,8 @@ window.SITE_AR = {
     email: "nalmohammadi0026@stu.kau.edu.sa",
     city: "جدة",
     whatsapp: "",   // بالصيغة الدولية بدون + مثل 9665XXXXXXXX
-    linkedin: "",
-    x: "",
+    linkedin: "https://www.linkedin.com/in/norahalmohammadi",
+    x: "https://x.com/nouraameen99",
     tiktok: "",
     orcid: "",      // مثل 0000-0000-0000-0000
     cv: ""          // مسار ملف السيرة داخل المستودع مثل files/cv.pdf

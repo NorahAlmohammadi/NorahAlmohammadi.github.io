@@ -222,6 +222,8 @@ dialog[open]{display:flex;flex-direction:column}
 .lang:hover,.lang:focus-visible{border-color:var(--acc)}
 .hero-actions{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .hero-actions .btn{margin-bottom:6px}
+.hero-social{margin-bottom:6px}
+.hero-social:empty{display:none}
 .contents-band{padding-top:clamp(40px,6vw,72px)}
 .toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin-top:32px}
 .toc-item{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s,transform .3s}

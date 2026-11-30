@@ -166,7 +166,7 @@
     if (C.whatsapp) { $("wa").textContent = "+" + C.whatsapp; $("wa").href = "https://wa.me/" + C.whatsapp; $("waRow").classList.remove("hide"); }
     if (C.orcid) { $("orcid").textContent = C.orcid; $("orcid").href = "https://orcid.org/" + C.orcid; $("orcidRow").classList.remove("hide"); }
     const soc = [["linkedin", "ti-brand-linkedin", "LinkedIn"], ["x", "ti-brand-x", "X"], ["tiktok", "ti-brand-tiktok", "TikTok"]].filter(k => C[k[0]]);
-    if (soc.length) { $("social").innerHTML = soc.map(k => `<a href="${esc(C[k[0]])}" target="_blank" rel="noopener" aria-label="${k[2]}"><i class="ti ${k[1]}" aria-hidden="true"></i></a>`).join(""); $("socRow").classList.remove("hide"); }
+    if (soc.length) { $("heroSocial").innerHTML = soc.map(k => `<a href="${esc(C[k[0]])}" target="_blank" rel="noopener" aria-label="${k[2]}" title="${k[2]}"><i class="ti ${k[1]}" aria-hidden="true"></i></a>`).join(""); $("social").innerHTML = soc.map(k => `<a href="${esc(C[k[0]])}" target="_blank" rel="noopener" aria-label="${k[2]}"><i class="ti ${k[1]}" aria-hidden="true"></i></a>`).join(""); $("socRow").classList.remove("hide"); }
     $("yr").textContent = new Date().getFullYear();
 
     $("rClose").setAttribute("aria-label", U.close); $("lbClose").setAttribute("aria-label", U.close);
