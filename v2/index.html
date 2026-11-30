@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<script>try{var d=document.documentElement;d.dataset.theme=localStorage.getItem("v2theme")||"dark";if(localStorage.getItem("lang")==="en"){d.lang="en";d.dir="ltr"}}catch(e){document.documentElement.dataset.theme="dark"}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نوره المحمدي | ملف الإنجاز</title>
+<meta name="description" content="ملف إنجاز نوره المحمدي، باحثة ماجستير في القيادة والسياسات التربوية بجامعة الملك عبدالعزيز">
+<meta name="theme-color" content="#0d0b10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Readex+Pro:wght@300;400;500&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <svg class="seal big" viewBox="0 0 200 200"><defs><path id="ringI" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="92" class="sr"/><circle cx="100" cy="100" r="62" class="sr"/><text class="st"><textPath href="#ringI" class="ringtxt"></textPath></text><text x="100" y="118" text-anchor="middle" class="sm">ن</text></svg>
+  <i class="iline"></i>
+</div>
+
+<header class="bar" id="bar">
+  <a class="mark" href="#top" id="mark"></a>
+  <nav class="chapters" id="navLinks"></nav>
+  <div class="tools">
+    <button class="tool" id="snd" aria-pressed="true"><i class="ti ti-volume" aria-hidden="true"></i></button>
+    <button class="tool" id="lang"></button>
+    <button class="tool" id="mode"><i class="ti ti-sun" aria-hidden="true"></i></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow rv" data-t="kicker"></p>
+      <h1 class="rv" id="name"></h1>
+      <i class="goldline rv"></i>
+      <p class="role rv" id="role"></p>
+      <div class="chips rv" id="interests"></div>
+      <div class="social rv" id="heroSocial"></div>
+    </div>
+    <div class="hero-seal rv">
+      <svg class="seal" viewBox="0 0 200 200"><defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><circle cx="100" cy="100" r="92" class="sr"/><circle cx="100" cy="100" r="62" class="sr"/><text class="st spin"><textPath href="#ring" class="ringtxt"></textPath></text></svg>
+      <img src="../assets/logos/kau-education.png" alt="" class="seal-logo">
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="ticker" id="ticker"><span class="tk-label" id="tkLabel"></span><a class="tk-item" id="tkItem"></a></div>
+</section>
+
+<section class="toc-sec" id="contents">
+  <div class="wrap">
+    <h2 class="ch rv"><span class="ch-n" id="tocN"></span><span id="tocT"></span></h2>
+    <ol class="toc" id="toc"></ol>
+  </div>
+</section>
+
+<section class="chapter" id="about">
+  <div class="wrap">
+    <h2 class="ch rv"><span class="ch-n" data-ch="1"></span><span data-cht="about"></span></h2>
+    <div class="about">
+      <div class="rv" id="aboutTxt"></div>
+      <ol class="path rv" id="tl"></ol>
+    </div>
+    <div class="shelf rv" id="shelf"></div>
+  </div>
+</section>
+
+<section class="chapter" id="works">
+  <div class="wrap">
+    <h2 class="ch rv"><span class="ch-n" data-ch="2"></span><span data-cht="works"></span></h2>
+    <div class="tabs rv" data-tabs="works" role="tablist"></div>
+    <div class="panels" data-panels="works">
+      <div class="panel" data-panel="research" id="pResearch"></div>
+      <div class="panel" data-panel="papers" id="pPapers"></div>
+      <div class="panel" data-panel="translation" id="pTranslation"></div>
+      <div class="panel" data-panel="talks" id="pTalks"></div>
+      <div class="panel" data-panel="coverage" id="pCoverage"></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="career">
+  <div class="wrap">
+    <h2 class="ch rv"><span class="ch-n" data-ch="3"></span><span data-cht="career"></span></h2>
+    <div class="tabs rv" data-tabs="career" role="tablist"></div>
+    <div class="panels" data-panels="career">
+      <div class="panel" data-panel="exp" id="cExp"></div>
+      <div class="panel" data-panel="ach" id="cAch"></div>
+      <div class="panel" data-panel="courses" id="cCourses"></div>
+      <div class="panel" data-panel="skills" id="cSkills"></div>
+      <div class="panel" data-panel="certs" id="cCerts"></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="library">
+  <div class="wrap">
+    <h2 class="ch rv"><span class="ch-n" data-ch="4"></span><span data-cht="library"></span></h2>
+    <p class="lead rv" data-t="resLead"></p>
+    <div class="tabs rv" id="resTabs" role="tablist"></div>
+    <div class="res-list" id="resList"></div>
+  </div>
+</section>
+
+<section class="chapter closing" id="contact">
+  <div class="wrap">
+    <h2 class="ch rv"><span class="ch-n" data-ch="5"></span><span data-cht="contact"></span></h2>
+    <div class="contact rv">
+      <a class="mail" id="email"></a>
+      <div class="social" id="social"></div>
+    </div>
+    <div class="logos rv" id="logos"></div>
+  </div>
+</section>
+</main>
+<footer class="foot">© <span id="yr"></span> <span id="fName"></span> · <span data-t="footer"></span></footer>
+
+<dialog id="reader">
+  <div class="r-head"><div><span class="r-label" id="rLabel"></span><b id="rTitle"></b></div><button class="r-x" id="rClose"><i class="ti ti-x" aria-hidden="true"></i></button></div>
+  <div class="r-pages" id="rPages"></div>
+  <div class="r-foot"><button class="r-nav" id="rPrev"><i class="ti ti-arrow-right flip" aria-hidden="true"></i></button><span id="rCount"></span><button class="r-nav" id="rNext"><i class="ti ti-arrow-left flip" aria-hidden="true"></i></button></div>
+</dialog>
+<dialog id="lightbox"><button class="r-x" id="lbClose"><i class="ti ti-x" aria-hidden="true"></i></button><img id="lbImg" alt=""><p id="lbCap"></p></dialog>
+
+<script src="../js/content.js"></script>
+<script src="../js/content-en.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
