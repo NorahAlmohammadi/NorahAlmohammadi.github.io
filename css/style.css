@@ -406,3 +406,5 @@ button.btn{background:none;cursor:pointer;font:inherit;font-size:15px}
 .hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}.hero-in>*:nth-child(5){animation-delay:.48s}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 :lang(en) .hero h1{line-height:1.1}
+
+[data-theme=dark] .cg-head i,[data-theme=dark] .cgroup li::before,[data-theme=dark] .cgroup .cert-btn{filter:brightness(1.7) saturate(1.1)}
