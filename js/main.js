@@ -124,7 +124,10 @@
     $("about").innerHTML = S.about.map(p => `<p class="soft">${esc(p)}</p>`).join("");
     $("tags").innerHTML = S.tags.map(t => `<span>${esc(t)}</span>`).join("");
     $("tl").innerHTML = S.timeline.map(t => `<li><b>${esc(t.title)}</b><small>${esc(t.note)}</small></li>`).join("");
-    $("shelf").innerHTML = S.works.map(w => `<span class="book" tabindex="0" style="background:${esc(w.color)};height:${+w.h || 250}px">${esc(w.title)}</span>`).join("");
+    $("shelf").innerHTML = S.works.map((w, i) => {
+      const tag = w.url ? "a" : "div", href = w.url ? ` href="${esc(w.url)}" target="_blank" rel="noopener"` : "";
+      return `<${tag} class="book"${href}><span class="num">${String(i + 1).padStart(2, "0")}</span><span class="pt"><b>${esc(w.title)}</b><small>${esc(w.desc)}</small></span><span class="st">${esc(w.status)}${w.url ? ' <i class="ti ti-arrow-up-left" aria-hidden="true"></i>' : ""}</span></${tag}>`;
+    }).join("");
     const icons = { video: "ti-player-play", blog: "ti-article", report: "ti-file-analytics" };
     $("plates").innerHTML = S.featured.map(r => `<a class="plate" href="${esc(r.url)}" target="_blank" rel="noopener"><i class="ti ${icons[r.type] || "ti-link"}" aria-hidden="true"></i><b>${esc(r.title)}</b><small>${esc(r.note)}</small></a>`).join("");
 

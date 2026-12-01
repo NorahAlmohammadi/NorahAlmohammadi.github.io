@@ -43,10 +43,10 @@ window.SITE_EN = {
     { title: "First paper at an international conference", note: "3rd International Conference on AI in Education and Scientific Research, October 2026" }
   ],
   works: [
-    { title: "Jasr initiative", color: "#8a6fa3", h: 300 },
-    { title: "Jana platform", color: "#c98a98", h: 260 },
-    { title: "Masar", color: "#6f8f74", h: 230 },
-    { title: "Institutionalisation kit", color: "#b7a6c9", h: 280 }
+    { title: "Jana platform", desc: "Turns a research paper into applied outputs: a training kit, a policy brief, a community initiative and simplified content.", status: "Trial version live", url: "https://jana-platform.github.io" },
+    { title: "Masar", desc: "A shared space for the researcher and her supervisor while writing the thesis: logged progress, comments and deadlines.", status: "In use" },
+    { title: "Institutionalisation kit", desc: "A two-hour training kit, built on my study, preparing graduate students for the community-responsibility institutionalisation assignment.", status: "In preparation" },
+    { title: "Jasr initiative", desc: "A certified partnerships base linking College of Education graduate students and volunteers with community organisations.", status: "Initiative design" }
   ],
   featured: [
     { type: "video", title: "Video episode", note: "Rules for AI in scientific research", url: "https://youtu.be/0dhOsZCUsq8" },
