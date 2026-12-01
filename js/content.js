@@ -347,7 +347,7 @@ window.SITE_AR = {
   // مشتركة بين اللغتين
   contact: {
     email: "nalmohammadi0026@stu.kau.edu.sa",
-    personalEmail: "",  // الإيميل الشخصي (تظهر أيقونته في الواجهة والتواصل)
+    personalEmail: "nalameen99@gmail.com",  // الإيميل الشخصي (تظهر أيقونته في الواجهة والتواصل)
     city: "جدة",
     whatsapp: "",   // بالصيغة الدولية بدون + مثل 9665XXXXXXXX
     linkedin: "https://www.linkedin.com/in/norahalmohammadi",
