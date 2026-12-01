@@ -390,3 +390,28 @@ body::before{content:"";position:fixed;inset:-50%;z-index:-1;pointer-events:none
   animation:drift 60s linear infinite alternate}
 @keyframes drift{from{transform:translate3d(0,0,0) rotate(0deg)}to{transform:translate3d(6%,4%,0) rotate(3deg)}}
 @media (prefers-reduced-motion:reduce){body::before{animation:none}}
+
+/* الواجهة: صورة الكتب بطبقة داكنة وحركة تقريب بطيئة */
+.hero{max-width:none;min-height:88svh;margin:0;padding:96px max(6vw,16px);place-items:center;text-align:center;overflow:hidden;isolation:isolate;color:#f3ede3;--gold:#d6b676}
+.hero-bg{position:absolute;inset:0;z-index:-1;background:url(../assets/work/hero-books.webp) center 40%/cover no-repeat;animation:kenburns 28s ease-in-out infinite alternate;transform-origin:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,14,12,.62),rgba(20,14,12,.72) 60%,rgba(20,14,12,.86)),radial-gradient(70% 60% at 50% 45%,rgba(20,14,12,.2),rgba(20,14,12,.55))}
+@keyframes kenburns{from{transform:scale(1.04) translate3d(0,0,0)}to{transform:scale(1.16) translate3d(-1.5%,-2%,0)}}
+@media (prefers-reduced-motion:reduce){.hero-bg{animation:none}}
+.hero-in{max-width:900px;display:flex;flex-direction:column;align-items:center}
+.hero .verse{display:inline-block;color:var(--gold);font:500 clamp(22px,2.6vw,30px)/1.6 "Lateef",serif;padding:4px 22px;border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);border-radius:99px;background:rgba(214,182,118,.08)}
+.hero h1{color:#fbf7f0;margin-top:14px;line-height:1.35;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero p.role{color:var(--gold);font-size:clamp(20px,2.6vw,28px);margin:6px 0 0;max-width:none}
+.hero .interests{justify-content:center;margin-top:26px}
+.hero .interests span{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#efe7da;backdrop-filter:blur(4px)}
+.hero .hero-actions{justify-content:center;align-items:center;margin-top:34px;gap:12px}
+.hbtn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;transition:transform .3s ease,box-shadow .3s ease}
+.hbtn:hover,.hbtn:focus-visible{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.3);outline:none}
+.hbtn.gold{background:var(--gold);color:#2a1f14}
+.hbtn.light{background:#fbf7f0;color:#2a1f14}
+.hero .btn{border-color:#efe7da;color:#efe7da}
+.hero .hero-social{margin-top:22px;justify-content:center}
+.hero .social a{color:#efe7da;border-color:rgba(255,255,255,.22)}
+.hero-in>*{animation:rise .9s ease both}
+.hero-in>*:nth-child(2){animation-delay:.12s}.hero-in>*:nth-child(3){animation-delay:.24s}.hero-in>*:nth-child(4){animation-delay:.36s}.hero-in>*:nth-child(5){animation-delay:.48s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+:lang(en) .hero h1{line-height:1.1}
