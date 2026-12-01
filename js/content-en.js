@@ -99,29 +99,29 @@ window.SITE_EN = {
     coursesH: "Training courses",
     coursesLead: "Every course I have taken, grouped by field.",
     courses: [
-      { icon: "ti-chess", name: "Planning and strategy", c: "#7a5f95", items: [
+      { icon: "ti-chess", name: "Planning and strategy", c: "#7a2e22", items: [
         { t: "Strategic planning", m: "Sdeem · 2021", cert: "c02" },
         { t: "Planning, organising and performance measurement", m: "Doroob · 3 hours · 2021", cert: "c10" },
         { t: "Strategic plans for digital transformation" },
         { t: "Project management as a life skill", m: "Edraak · 2020", cert: "c13" },
         { t: "Feasibility studies", m: "National Entrepreneurship Institute · 2021", cert: "c05" }
       ]},
-      { icon: "ti-building-bank", name: "Management and governance", c: "#6f8f74", items: [
+      { icon: "ti-building-bank", name: "Management and governance", c: "#a07a32", items: [
         { t: "Fundamentals of management", m: "Doroob · 3 hours · 2021", cert: "c09" },
         { t: "Government financial oversight", m: "Institute of Public Administration · 2020", cert: "c11" },
         { t: "Innovation in government work", m: "Edraak · 2020", cert: "c12" },
         { t: "Organisational structures and manuals" }
       ]},
-      { icon: "ti-heart-handshake", name: "Community work and leadership", c: "#b58a4a", items: [
+      { icon: "ti-heart-handshake", name: "Community work and leadership", c: "#5c3d26", items: [
         { t: "Foundations of community work and development initiative design", m: "Al Fozan Academy · 23 hours · 2026", cert: "../work/certificate-raed" },
         { t: "Advanced Raed in Social Initiative Design" },
         { t: "The American ideology of leader-making", m: "Faculty of Economics and Administration · 2019", cert: "c16" }
       ]},
-      { icon: "ti-speakerphone", name: "Marketing and media", c: "#c98a98", items: [
+      { icon: "ti-speakerphone", name: "Marketing and media", c: "#9a6440", items: [
         { t: "Digital marketing and brand identity basics" },
         { t: "How to volunteer in media", m: "Faculty of Communication and Media · 2021", cert: "c08" }
       ]},
-      { icon: "ti-sparkles", name: "Digital and personal skills", c: "#5f7f9a", items: [
+      { icon: "ti-sparkles", name: "Digital and personal skills", c: "#3e4a5c", items: [
         { t: "Information security", m: "Doroob · 3 hours · 2021", cert: "c03" },
         { t: "Social engineering", m: "Ataa Tech initiative · 2021", cert: "c04" },
         { t: "Debate skills", m: "Misk, Youth Voice programme · 2022", cert: "c01" },
