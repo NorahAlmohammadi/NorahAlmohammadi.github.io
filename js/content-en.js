@@ -9,7 +9,7 @@ window.SITE_EN = {
     steps: ["About me", "My path", "Projects", "Sources I learned from"],
     projectsNote: "Projects I am building to connect research with practice.",
     sourcesNote: "Sources I relied on in my research and talks.", allSources: "All resources",
-    contentsK: "Contents", contentsT: "What you will find in this portfolio",
+    contentsK: "Contents", contentsT: "Inside this portfolio",
     newsK: "Latest news", newsT: "What's new",
     researchK: "Research · Peer-reviewed paper at an international conference",
     findings: "What the literature shows", proposalH: "The proposed model", certBtn: "Participation certificate",

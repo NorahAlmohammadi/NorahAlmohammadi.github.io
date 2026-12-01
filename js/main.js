@@ -117,7 +117,7 @@
     if (C.cv) { $("cvBtn").href = C.cv; $("cvBtn").classList.remove("hide"); }
 
     // الفهرس
-    $("toc").innerHTML = S.contents.map((c, i) => `<a class="toc-item" href="${c[0]}"><i class="ti ${c[1]}" aria-hidden="true"></i><span class="toc-n">${String(i + 1).padStart(2, "0")}</span><b>${esc(c[2])}</b><small>${esc(c[3])}</small></a>`).join("");
+    $("toc").innerHTML = S.contents.map((c, i) => `<a class="toc-item" href="${c[0]}" title="${esc(c[3])}"><span class="toc-n">${String(i + 1).padStart(2, "0")}</span><b>${esc(c[2])}</b><span class="toc-dots" aria-hidden="true"></span><i class="ti ti-arrow-narrow-left flip" aria-hidden="true"></i></a>`).join("");
 
     // البطاقة المتبدلة
     $("steps").innerHTML = U.steps.map((s, i) => `<li><button data-i="${i}">${esc(s)}</button></li>`).join("");
