@@ -352,7 +352,7 @@ window.SITE_AR = {
     whatsapp: "",   // بالصيغة الدولية بدون + مثل 9665XXXXXXXX
     linkedin: "https://www.linkedin.com/in/norahalmohammadi",
     x: "https://x.com/nouraameen99",
-    tiktok: "",
+    tiktok: "https://www.tiktok.com/@nalameen99",
     orcid: "",      // مثل 0000-0000-0000-0000
     cv: ""          // مسار ملف السيرة داخل المستودع مثل files/cv.pdf
   }
