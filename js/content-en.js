@@ -165,7 +165,7 @@ window.SITE_EN = {
     translation: {
       label: "Academic translation",
       title: "AI-assisted academic writing: recommendations for ethical use",
-      sub: "Cheng, Calhoun & Reedy (2025) · Arabic translation by Norah Almohammadi",
+      sub: "Cheng, Calhoun & Reedy (2025) · AI-assisted Arabic translation, reviewed by Norah Almohammadi",
       pages: [
         { k: "Abstract", h: "A powerful tool with real risks", p: ["Since ChatGPT's wide release in 2022, generative AI tools have become available to researchers worldwide. Studies have found problems with plagiarism, hallucination and fabricated references, raising legitimate concerns about accuracy and integrity in academic writing.", "The paper reviews publishers' positions, describes potential problems, and proposes three categories of ethical use and four guiding principles."] },
         { k: "Publishers", h: "Two shared principles", l: ["AI is not an author and should not be credited with academic work, because it cannot take responsibility for published work.", "The researcher's intellectual and creative contribution comes first; the tool must not replace it."] },
