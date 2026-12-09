@@ -284,7 +284,6 @@ window.SITE_EN = {
   ],
 
   skills: [
-    { icon: "ti-language", name: "Academic translation", note: "Rendering a peer-reviewed paper into Arabic accurately, with human review at every stage.", ev: [["#translation", "Cheng et al. translation"]] },
     { icon: "ti-search", name: "Systematic literature review", note: "Collecting studies, organising them into themes and identifying the gap.", ev: [["#research", "Conference paper"], ["#papers", "Policy proposal"]] },
     { icon: "ti-zoom-check", name: "Methodological critique", note: "Assessing the fit between method, sample, instruments and findings.", ev: [["#papers", "Critique of two studies"]] },
     { icon: "ti-file-certificate", name: "Policy writing", note: "Turning a gap into a proposal with an implementing body and indicators.", ev: [["#papers", "Policy proposal"], ["#research", "Conference paper"]] },
