@@ -44,7 +44,7 @@ window.SITE_EN = {
   ],
   works: [
     { title: "Jana platform", desc: "Turns a research paper into applied outputs: a training kit, a policy brief, a community initiative and simplified content.", status: "Trial version live", url: "https://jana-platform.github.io" },
-    { title: "Masar", desc: "A shared space for the researcher and her supervisor while writing the thesis: logged progress, comments and deadlines.", status: "In use" }
+    { title: "Masar", desc: "A shared space for the researcher and her supervisor while writing the thesis: logged progress, comments and deadlines.", status: "In use", url: "https://masar-thesis.github.io" }
   ],
   featured: [
     { type: "video", title: "Video episode", note: "Rules for AI in scientific research", url: "https://youtu.be/0dhOsZCUsq8" },
